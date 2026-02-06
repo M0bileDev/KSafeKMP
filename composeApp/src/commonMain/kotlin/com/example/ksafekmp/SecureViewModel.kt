@@ -12,10 +12,7 @@ class SecureViewModel(
         private set
 
     var userProfile by kSafe.mutableStateOf(
-        UserProfile(
-            email = "",
-            password = ""
-        )
+        UserProfile()
     )
         private set
 
